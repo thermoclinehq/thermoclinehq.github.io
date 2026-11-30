@@ -73,7 +73,7 @@ def main():
     x_lines = [f"## Post {title} on X", "", "Post 1/ first, then each next one as a reply to the previous.", ""]
     x_lines += [f"{i}. [open in X]({x_intent(p)}) — {p.splitlines()[0][:80]}…" for i, p in enumerate(posts, 1)]
     cast, cast_link = farcaster_cast(posts, date)
-    x_lines += ["", "## Post on Farcaster", "", f"One cast with the chart and the report attached: [open in Farcaster]({cast_link})"]
+    x_lines += ["", "## Post on Farcaster", "", f"One cast with the report (and its chart) attached: [open in Farcaster]({cast_link})"]
     summary(x_lines)
 
     published = {}

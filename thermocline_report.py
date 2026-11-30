@@ -413,12 +413,15 @@ FARCASTER_CAST_BYTES = 1024
 
 def farcaster_cast(posts, date):
     """Farcaster gets one cast, not a thread: all posts if they fit, else the first and the last.
-    Embeds: the chart and the report page, which are live once the site is deployed.
+    Embed: the report page, live once the site is deployed (its preview card already shows the chart).
     shortcut: manual posting via compose link — automated casting needs a paid Neynar plan and an on-chain signer."""
+    # farcaster.xyz's composer crashes on "%" in the text when embeds are present (it decodes twice; tested 2026-11-30):
+    # the fullwidth percent sign looks the same and survives either way.
+    posts = [p.replace("%", "％") for p in posts]
     text = "\n\n".join(posts)
     if len(text.encode()) > FARCASTER_CAST_BYTES:
         text = posts[0] + "\n\n" + posts[-1]
-    embeds = [f"{SITE_URL}/reports/{date}-radar.png", f"{SITE_URL}/reports/{date}-thermocline-report.html"]
+    embeds = [f"{SITE_URL}/reports/{date}-thermocline-report.html"]
     return text, "https://farcaster.xyz/~/compose?text=" + quote(text, safe="") + "".join(
         "&embeds[]=" + quote(e, safe="") for e in embeds)
 
@@ -439,7 +442,7 @@ def pr_body(sig, issue, posts, new_count, notes_path):
     for i, p in enumerate(posts, 1):
         L += [f"**{i}/{len(posts)}** ({len(p)} chars) · [open in X]({x_intent(p)})", "", "```", p, "```", ""]
     cast, link = farcaster_cast(posts, date)
-    L += ["### Cast for Farcaster", "", f"One cast ({len(cast.encode())} bytes) with the chart and the report attached · "
+    L += ["### Cast for Farcaster", "", f"One cast ({len(cast.encode())} bytes) with the report (and its chart) attached · "
           f"[open in Farcaster]({link})", ""]
     return "\n".join(L)
 
