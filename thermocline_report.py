@@ -408,6 +408,21 @@ def x_intent(text):
     return "https://x.com/intent/post?text=" + quote(text, safe="")
 
 
+FARCASTER_CAST_BYTES = 1024
+
+
+def farcaster_cast(posts, date):
+    """Farcaster gets one cast, not a thread: all posts if they fit, else the first and the last.
+    Embeds: the chart and the report page, which are live once the site is deployed.
+    shortcut: manual posting via compose link — automated casting needs a paid Neynar plan and an on-chain signer."""
+    text = "\n\n".join(posts)
+    if len(text.encode()) > FARCASTER_CAST_BYTES:
+        text = posts[0] + "\n\n" + posts[-1]
+    embeds = [f"{SITE_URL}/reports/{date}-radar.png", f"{SITE_URL}/reports/{date}-thermocline-report.html"]
+    return text, "https://farcaster.xyz/~/compose?text=" + quote(text, safe="") + "".join(
+        "&embeds[]=" + quote(e, safe="") for e in embeds)
+
+
 def pr_body(sig, issue, posts, new_count, notes_path):
     st = {s: sum(m["status"] == s for m in sig["metrics"]) for s in ("signal", "cooling")}
     watch = sum(m["status"].startswith("watch") for m in sig["metrics"])
@@ -418,10 +433,14 @@ def pr_body(sig, issue, posts, new_count, notes_path):
          f"1. Read `reports/{date}-thermocline-report.md` (and the chart `reports/{date}-radar.png`).",
          f"2. Write the editor's take in `{notes_path}` on this branch (*Add file* in the GitHub UI, 3-5 sentences).",
          "3. **Merge.** The merge re-renders the report with the take, deploys the site and posts it to Telegram.",
-         "4. Post the thread on X with the links below (1/ first, then each one as a reply).", "",
+         "4. After the publish run: post the thread on X (1/ first, then each one as a reply) and the cast on Farcaster, "
+         "with the links below (also in the run summary).", "",
          "Close the PR without merging to skip this week.", "", "### Thread for X", ""]
     for i, p in enumerate(posts, 1):
         L += [f"**{i}/{len(posts)}** ({len(p)} chars) · [open in X]({x_intent(p)})", "", "```", p, "```", ""]
+    cast, link = farcaster_cast(posts, date)
+    L += ["### Cast for Farcaster", "", f"One cast ({len(cast.encode())} bytes) with the chart and the report attached · "
+          f"[open in Farcaster]({link})", ""]
     return "\n".join(L)
 
 

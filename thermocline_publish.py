@@ -2,7 +2,8 @@
 """Thermocline — announce a published report.
 
 Telegram: posts the radar chart (caption = title + link), then the thread as one message, via the Bot API.
-X: posting through the API is paid since 2026, so this only prints "open in X" links for manual posting
+X and Farcaster: automated posting is paid (X API since 2026; Farcaster needs a Neynar plan and an on-chain signer),
+   so this only prints "open in X" / "open in Farcaster" links for manual posting
    (to the GitHub Actions run summary when GITHUB_STEP_SUMMARY is set).
 
 Usage: python3 thermocline_publish.py DATE [--dry-run] [--force]
@@ -17,7 +18,7 @@ import os
 import subprocess
 import sys
 
-from thermocline_report import LOG, REPORTS, SITE_URL, x_intent
+from thermocline_report import LOG, REPORTS, SITE_URL, farcaster_cast, x_intent
 
 PUBLISHED = os.path.join(LOG, "published.json")
 TG_TEXT_LIMIT, TG_CAPTION_LIMIT = 4096, 1024
@@ -71,6 +72,8 @@ def main():
     # X: links for manual posting
     x_lines = [f"## Post {title} on X", "", "Post 1/ first, then each next one as a reply to the previous.", ""]
     x_lines += [f"{i}. [open in X]({x_intent(p)}) — {p.splitlines()[0][:80]}…" for i, p in enumerate(posts, 1)]
+    cast, cast_link = farcaster_cast(posts, date)
+    x_lines += ["", "## Post on Farcaster", "", f"One cast with the chart and the report attached: [open in Farcaster]({cast_link})"]
     summary(x_lines)
 
     published = {}
