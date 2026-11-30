@@ -20,23 +20,23 @@ A **signal** fires when the 30-day change of a share sits 2+ standard deviations
 |---|---|---|---|---|---|
 | ▲ signal | Sui share of stablecoin supply | 0.22% | +0.08pp | +4.1 | 2026-11-23 |
 | ▲ signal | Ink share of stablecoin supply | 0.17% | +0.11pp | +3.9 | 2026-11-19 |
-| ▼ cooling | Tron share of DEX volume | 1.01% | -1.18pp | -3.4 | 2026-11-30 |
+| ▼ cooling | Tron share of DEX volume | 1.01% | -1.19pp | -3.4 | 2026-11-30 |
 | ▲ signal | Aptos share of stablecoin supply | 0.34% | +0.12pp | +2.6 | 2026-11-26 |
-| ↘ watch | Ethereum share of DEX volume | 15.91% | -10.13pp | -2.6 | 2026-05-23 |
+| ↘ watch | Ethereum share of DEX volume | 15.89% | -10.16pp | -2.6 | 2026-05-23 |
 | ▲ signal | Tron share of stablecoin supply | 32.94% | +1.45pp | +2.5 | 2026-11-10 |
 | ▲ signal | Ink share of DEX volume | 0.09% | +0.05pp | +2.2 | 2026-11-27 |
-| ↗ watch | Basis Trading share of fees | 1.42% | +0.58pp | +2.2 | 2026-08-10 |
+| ↗ watch | Basis Trading share of fees | 1.42% | +0.58pp | +2.1 | 2026-08-10 |
 | ▼ cooling | Ethereum share of stablecoin supply | 45.74% | -1.83pp | -2.1 | 2026-11-25 |
-| ▲ signal | HIP-3 share of Hyperliquid open interest | 45.02% | +10.30pp | +2.0 | 2026-11-17 |
-| ↗ watch | Stablecoin Issuer share of fees | 41.58% | +9.77pp | +1.8 | 2026-10-08 |
-| ↘ watch | Liquid Staking share of fees | 5.23% | -1.86pp | -1.7 | 2026-02-04 |
+| ▲ signal | HIP-3 share of Hyperliquid open interest | 45.03% | +10.31pp | +2.0 | 2026-11-17 |
+| ↘ watch | Liquid Staking share of fees | 5.22% | -1.87pp | -1.8 | 2026-02-04 |
+| ↗ watch | Stablecoin Issuer share of fees | 41.49% | +9.68pp | +1.8 | 2026-10-08 |
 | ↘ watch | Monad share of stablecoin supply | 0.20% | -0.02pp | -1.7 | – |
-| ↘ watch | Hyperliquid crypto perps share of on-chain perp open interest (excl. HIP-3) | 36.99% | -5.31pp | -1.7 | 2026-09-02 |
-| ↗ watch | Polygon share of DEX volume | 3.67% | +1.35pp | +1.7 | 2026-04-01 |
+| ↘ watch | Hyperliquid crypto perps share of on-chain perp open interest (excl. HIP-3) | 36.97% | -5.33pp | -1.7 | 2026-09-02 |
 | ↘ watch | Solana share of stablecoin supply | 4.68% | -0.26pp | -1.7 | 2024-05-20 |
+| ↗ watch | Polygon share of DEX volume | 3.67% | +1.34pp | +1.7 | 2026-04-01 |
 | ↘ watch | Dexs share of DEX volume | 80.23% | -5.43pp | -1.6 | 2026-07-04 |
-| ↗ watch | CDP share of fees | 1.71% | +0.34pp | +1.6 | 2026-10-24 |
-| ↗ watch | Prediction Market share of DEX volume | 14.68% | +5.26pp | +1.6 | 2026-06-17 |
+| ↗ watch | CDP share of fees | 1.70% | +0.34pp | +1.6 | 2026-10-24 |
+| ↗ watch | Prediction Market share of DEX volume | 14.70% | +5.27pp | +1.6 | 2026-06-17 |
 
 ![Thermocline radar](2026-11-30-radar.png)
 
@@ -47,14 +47,14 @@ Total stablecoin supply: **$282.2B** (-$2.3B in 7 days, -$16.1B in 30 days).
 | Chain | Supply | Δ 7d | Δ 30d | Share | Share z |
 |---|---|---|---|---|---|
 | Ethereum | $129.0B | -$1.1B | -$12.8B | 45.71% | -2.1 |
-| Solana | $12.9B | -$521.5M | -$1.8B | 4.57% | -1.7 |
-| Tron | $93.2B | -$390.7M | -$1.3B | 33.02% | +2.5 |
+| Solana | $12.9B | -$521.6M | -$1.8B | 4.57% | -1.7 |
+| Tron | $93.2B | -$390.9M | -$1.3B | 33.03% | +2.5 |
 | Hyperliquid L1 | $5.9B | +$12.9M | -$883.5M | 2.10% | -1.4 |
 | Arc | $1.7B | +$190.2M | +$631.0M | 0.62% | n/a |
-| BSC | $13.8B | -$108.8M | -$355.0M | 4.88% | +1.2 |
-| Ink | $507.5M | -$33.9M | +$346.0M | 0.18% | +3.9 |
+| BSC | $13.8B | -$109.1M | -$355.3M | 4.88% | +1.2 |
+| Ink | $507.5M | -$33.9M | +$346.1M | 0.18% | +3.9 |
 | Aptos | $980.2M | +$31.9M | +$342.1M | 0.35% | +2.6 |
-| Base | $4.9B | -$69.8M | -$301.9M | 1.72% | -1.3 |
+| Base | $4.9B | -$69.9M | -$301.9M | 1.72% | -1.3 |
 | Plasma | $1.1B | -$41.9M | -$238.6M | 0.39% | -1.5 |
 
 *Top 10 chains by size of the 30-day move. A chain can gain share while losing dollars when the total shrinks.*
@@ -66,7 +66,7 @@ Total stablecoin supply: **$282.2B** (-$2.3B in 7 days, -$16.1B in 30 days).
 | Chain | Volume 30d | Share | vs prior 30d | z |
 |---|---|---|---|---|
 | Ethereum | $47.8B | 19.8% | +2.78pp | -2.6 |
-| Solana | $43.5B | 18.1% | -5.61pp | -0.1 |
+| Solana | $43.6B | 18.1% | -5.59pp | -0.1 |
 | Base | $32.1B | 13.3% | +1.50pp | +1.3 |
 | BSC | $26.9B | 11.2% | -0.03pp | +0.0 |
 | Robinhood Chain | $17.0B | 7.1% | -2.73pp | -0.1 |
@@ -78,27 +78,27 @@ Total stablecoin supply: **$282.2B** (-$2.3B in 7 days, -$16.1B in 30 days).
 
 | Category | Volume 30d | Share | vs prior 30d |
 |---|---|---|---|
-| Dexs | $201.0B | 83.5% | -1.14pp |
-| Prediction Market | $27.8B | 11.6% | +2.17pp |
+| Dexs | $201.1B | 83.5% | -1.14pp |
+| Prediction Market | $27.9B | 11.6% | +2.17pp |
 | Bridge | $4.2B | 1.7% | +0.17pp |
 | Launchpad | $3.9B | 1.6% | -0.72pp |
 | Crypto Card Issuer | $949.8M | 0.4% | +0.05pp |
-| Yield | $862.0M | 0.4% | -0.07pp |
+| Yield | $862.3M | 0.4% | -0.07pp |
 | DEX Aggregator | $591.4M | 0.2% | -0.17pp |
 | RWA | $561.1M | 0.2% | +0.03pp |
 
-Memecoin rails (launchpads + trading apps): **1.98%** of DEX volume (+0.32pp in 30 days, z +0.4).
+Memecoin rails (launchpads + trading apps): **1.98%** of DEX volume (+0.31pp in 30 days, z +0.4).
 
 **Fees by category** (30 days)
 
 | Category | Fees 30d | Share | vs prior 30d | z |
 |---|---|---|---|---|
-| Stablecoin Issuer | $736.4M | 37.6% | +4.90pp | +1.8 |
+| Stablecoin Issuer | $736.4M | 37.6% | +4.89pp | +1.8 |
 | Dexs | $188.5M | 9.6% | -2.95pp | -1.2 |
 | Derivatives | $161.4M | 8.2% | -0.36pp | -0.3 |
-| Prediction Market | $146.3M | 7.5% | +1.55pp | +1.2 |
+| Prediction Market | $146.7M | 7.5% | +1.57pp | +1.2 |
 | Lending | $131.7M | 6.7% | +1.57pp | -0.2 |
-| Liquid Staking | $107.0M | 5.5% | -0.51pp | -1.7 |
+| Liquid Staking | $107.0M | 5.5% | -0.51pp | -1.8 |
 | Launchpad | $69.7M | 3.6% | -1.42pp | -0.0 |
 | RWA | $68.8M | 3.5% | -0.10pp | +0.3 |
 | Staking Pool | $58.3M | 3.0% | -0.06pp | -0.3 |
@@ -106,9 +106,9 @@ Memecoin rails (launchpads + trading apps): **1.98%** of DEX volume (+0.32pp in 
 
 ## 3. Inside Hyperliquid — crypto vs stocks and commodities (HIP-3)
 
-- HIP-3 share of Hyperliquid open interest: **45.0%** (+10.30pp in 30 days, z +2.0)
+- HIP-3 share of Hyperliquid open interest: **45.0%** (+10.31pp in 30 days, z +2.0)
 - HIP-3 (stocks, commodities) share of Hyperliquid fees: **12.7%** (+3.53pp in 30 days, z +0.5)
-- Hyperliquid crypto perps share of on-chain perp open interest (excl. HIP-3): **37.0%** (-5.31pp in 30 days, z -1.7)
+- Hyperliquid crypto perps share of on-chain perp open interest (excl. HIP-3): **37.0%** (-5.33pp in 30 days, z -1.7)
 
 Open interest (DefiLlama): Hyperliquid crypto perps $5.3B, HIP-3 markets $4.3B; all on-chain perp venues excluding HIP-3 $14.0B.
 
@@ -116,11 +116,11 @@ Open interest (DefiLlama): Hyperliquid crypto perps $5.3B, HIP-3 markets $4.3B; 
 
 | Dex | Markets | Open interest | 24h volume | Most traded |
 |---|---|---|---|---|
-| Hyperliquid crypto (`main`) | 179 | $6.3B | $5.8B | BTC, ETH, HYPE |
-| XYZ (`xyz`) | 125 | $4.2B | $2.6B | SKHX, XYZ100, SP500 |
-| EntropyIO (`io`) | 19 | $112.3M | $43.9M | NVDA, ANTH, SNDK |
-| Paragon (`para`) | 33 | $13.9M | $3.0M | UNITREE, STX, DRV |
-| Markets By Kinetiq (`mkts`) | 1 | $129.9K | $110.4K | BVIV |
+| Hyperliquid crypto (`main`) | 179 | $6.1B | $5.9B | BTC, ETH, HYPE |
+| XYZ (`xyz`) | 125 | $4.2B | $2.7B | SKHX, XYZ100, SP500 |
+| EntropyIO (`io`) | 19 | $109.9M | $47.9M | ANTH, NVDA, SNDK |
+| Paragon (`para`) | 33 | $13.4M | $3.3M | STX, UNITREE, ANTH |
+| Markets By Kinetiq (`mkts`) | 1 | $138.0K | $111.6K | BVIV |
 
 *New listings: baseline snapshot recorded this week; changes will be tracked from the next issue.*
 
@@ -128,12 +128,12 @@ Open interest (DefiLlama): Hyperliquid crypto perps $5.3B, HIP-3 markets $4.3B; 
 
 | Market | Funding (annualised) | Who pays | Open interest |
 |---|---|---|---|
-| xyz:UNITREE | -347% | shorts | $32.8M |
-| WLFI | -271% | shorts | $6.6M |
-| xyz:BB | 157% | longs | $5.4M |
-| xyz:ZHIPU | 99% | longs | $5.8M |
-| io:ANTH | -94% | shorts | $72.4M |
-| TRUMP | -63% | shorts | $8.6M |
+| WLFI | -622% | shorts | $6.8M |
+| xyz:ZHIPU | -248% | shorts | $5.7M |
+| xyz:CXMT | -234% | shorts | $13.7M |
+| xyz:PURRDAT | 100% | longs | $13.0M |
+| io:PRL | 76% | longs | $9.1M |
+| TRUMP | -73% | shorts | $9.5M |
 
 ## Signal log (public track record)
 

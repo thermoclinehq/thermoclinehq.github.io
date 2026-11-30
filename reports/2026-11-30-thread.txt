@@ -9,11 +9,11 @@ Stablecoin supply: $282.2B, -$16.1B in 30 days.
 
 ---
 
-2/ Momentum. DEX volume share, 30 days vs the 30 before: Ethereum +2.78pp, Solana -5.61pp. Fastest-growing category: Prediction Market (11.6% of DEX volume, +2.17pp).
+2/ Momentum. DEX volume share, 30 days vs the 30 before: Ethereum +2.78pp, Solana -5.59pp. Fastest-growing category: Prediction Market (11.6% of DEX volume, +2.17pp).
 
 ---
 
-3/ Inside Hyperliquid. Stock and commodity perps (HIP-3) are now 45.0% of Hyperliquid open interest, +10.30pp in 30 days (z +2.0).
+3/ Inside Hyperliquid. Stock and commodity perps (HIP-3) are now 45.0% of Hyperliquid open interest, +10.31pp in 30 days (z +2.0).
 
 ---
 
