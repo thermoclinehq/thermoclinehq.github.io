@@ -17,7 +17,7 @@ The small-chain signals (Sui, Aptos, Ink; Aptos and Ink each gained about $340M 
 
 ## Signals this week
 
-A **signal** fires when the 30-day change of a share sits 2+ standard deviations above its own last 180 days for 3 days in a row (**cooling** = the same, downwards). *Watch* = |z| ≥ 1.5, not yet a signal. *Now* = 7-day share; the tables below use 30-day windows, so the two can point in different directions.
+A **signal** fires when the 30-day change of a share sits 2+ standard deviations above its own last 180 days for 3 days in a row (**cooling** = the same, downwards). *Watch* = z beyond ±1.5, not yet a signal. *Now* = 7-day share; the tables below use 30-day windows, so the two can point in different directions.
 
 | Status | Metric | Now | Δ 30d | z | Last fired |
 |---|---|---|---|---|---|
