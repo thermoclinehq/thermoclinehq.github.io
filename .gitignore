@@ -1,0 +1,14 @@
+# internal project notes (not for publication)
+CLAUDE.md
+backtest_protocol.md
+backtest_verdict.md
+.claude/
+
+# raw data is re-downloaded by CI; the engine output each report was built from lives in reports/data/
+radar_data/
+build/
+thermo-core/target/
+_site/
+
+__pycache__/
+.DS_Store

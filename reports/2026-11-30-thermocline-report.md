@@ -1,7 +1,4 @@
----
-layout: page
-title: "Thermocline Report #001 — 2026-11-30"
----
+# Thermocline Report #001 — 2026-11-30
 
 *What is accelerating in on-chain liquidity this week. Early detection, not prediction.*
 
@@ -153,6 +150,8 @@ Every signal is logged the first time it is reported. In 12 weeks we will check 
 | 2026-11-30 | HIP-3 share of Hyperliquid open interest | ▲ up | 2026-11-17 | 2.20 |
 | 2026-11-30 | Lending share of fees | ▲ up | 2026-11-16 | 2.12 |
 | 2026-11-30 | Tron share of stablecoin supply | ▲ up | 2026-11-10 | 2.14 |
+
+*9 new this week.*
 
 ## Method
 

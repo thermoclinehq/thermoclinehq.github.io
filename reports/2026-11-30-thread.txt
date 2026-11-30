@@ -1,0 +1,22 @@
+Thermocline Report #001 (2026-11-30): what is accelerating in on-chain liquidity.
+
+Stablecoin supply: $282.2B, -$16.1B in 30 days.
+6 metrics accelerating, 2 cooling, 11 more on watch. 🧵
+
+---
+
+1/ Fuel. Biggest 30-day stablecoin inflow: Arc (+$631.0M). Biggest outflow: Ethereum (-$12.8B).
+
+---
+
+2/ Momentum. DEX volume share, 30 days vs the 30 before: Ethereum +2.78pp, Solana -5.61pp. Fastest-growing category: Prediction Market (11.6% of DEX volume, +2.17pp).
+
+---
+
+3/ Inside Hyperliquid. Stock and commodity perps (HIP-3) are now 45.0% of Hyperliquid open interest, +10.30pp in 30 days (z +2.0).
+
+---
+
+Early detection, not prediction: every signal is logged with its date and checked later.
+Full report: https://thermoclinehq.github.io/reports/2026-11-30-thermocline-report.html
+Data: DefiLlama, Hyperliquid API. Not financial advice.

@@ -1,0 +1,64 @@
+# Every Monday: fetch data, run the Rust engine, draft the report and open a pull request for review.
+# Nothing is published here: publishing happens when the PR (with the editor's take) is merged.
+name: Weekly report (draft PR)
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Monday 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: weekly-report
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Python dependencies
+        run: pip install --quiet matplotlib pandas numpy
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: thermo-core
+
+      - name: Rust engine tests
+        run: cargo test --release --quiet --manifest-path thermo-core/Cargo.toml
+
+      - name: Fetch data and draft the report
+        run: python3 thermocline_report.py --fetch
+
+      - name: Rust engine matches the backtest (parity)
+        run: python3 tests/check_parity.py
+
+      - name: Open or update the review pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          date=$(cat build/report_date)
+          branch="report/$date"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add reports log site
+          git commit --quiet -m "Draft: Thermocline report $date"
+          # a re-run in the same week replaces the draft
+          git push --force --quiet -u origin "$branch"
+          title="Thermocline report $date (draft)"
+          if gh pr view "$branch" --json state --jq .state 2>/dev/null | grep -q OPEN; then
+            gh pr edit "$branch" --title "$title" --body-file build/pr_body.md
+          else
+            gh pr create --base main --head "$branch" --title "$title" --body-file build/pr_body.md
+          fi
+          echo "Draft PR ready for $date" >> "$GITHUB_STEP_SUMMARY"
