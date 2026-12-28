@@ -6,6 +6,12 @@ Every signal is logged the first time it is reported and never edited afterwards
 
 | Logged | Metric | Direction | Fired on | z on that day |
 |---|---|---|---|---|
+| 2026-12-28 | Base share of stablecoin supply | ▲ up | 2026-12-28 | 2.50 |
+| 2026-12-28 | NFT Marketplace share of fees | ▲ up | 2026-12-27 | 3.70 |
+| 2026-12-28 | Stellar share of stablecoin supply | ▲ up | 2026-12-26 | 2.31 |
+| 2026-12-28 | Ink share of DEX volume | ▲ up | 2026-12-26 | 3.19 |
+| 2026-12-28 | Tron share of stablecoin supply | ▼ down | 2026-12-23 | -2.61 |
+| 2026-12-28 | Ethereum share of stablecoin supply | ▲ up | 2026-12-21 | 2.45 |
 | 2026-11-30 | Tron share of DEX volume | ▼ down | 2026-11-30 | -3.36 |
 | 2026-11-30 | Ink share of DEX volume | ▲ up | 2026-11-27 | 2.72 |
 | 2026-11-30 | Aptos share of stablecoin supply | ▲ up | 2026-11-26 | 2.30 |

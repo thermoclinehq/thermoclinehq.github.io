@@ -8,3 +8,9 @@ logged_on,metric_id,label,direction,signal_date,value,z,data_end
 2026-11-30,dex_share:Tron,Tron share of DEX volume,down,2026-11-30,0.010079,-3.36,2026-11-30
 2026-11-30,feecat_share:Lending,Lending share of fees,up,2026-11-16,0.073892,2.12,2026-11-30
 2026-11-30,hip3_oi_share,HIP-3 share of Hyperliquid open interest,up,2026-11-17,0.425509,2.20,2026-11-30
+2026-12-28,stable_share:Base,Base share of stablecoin supply,up,2026-12-28,0.018525,2.50,2026-12-28
+2026-12-28,stable_share:Ethereum,Ethereum share of stablecoin supply,up,2026-12-21,0.465737,2.45,2026-12-28
+2026-12-28,stable_share:Stellar,Stellar share of stablecoin supply,up,2026-12-26,0.002153,2.31,2026-12-28
+2026-12-28,stable_share:Tron,Tron share of stablecoin supply,down,2026-12-23,0.323945,-2.61,2026-12-28
+2026-12-28,dex_share:Ink,Ink share of DEX volume,up,2026-12-26,0.004200,3.19,2026-12-28
+2026-12-28,feecat_share:NFT Marketplace,NFT Marketplace share of fees,up,2026-12-27,0.029469,3.70,2026-12-28
